@@ -74,17 +74,7 @@ p { margin: 0 0 1em; }
 .btn:active { transform: translateY(1px); }
 .note { color: var(--ink-2); font-size: .95rem; }
 
-.hang { position: relative; padding-top: 1.75rem; }
-.hang::before { /* the rope */
-  content: ""; position: absolute; left: -1.25rem; right: -1.25rem; top: .55rem; height: 2px;
-  background: var(--rope); border-radius: 2px;
-}
-.hang::after { /* two pegs */
-  content: ""; position: absolute; inset: 0 0 auto 0; height: 34px; z-index: 1; pointer-events: none;
-  background:
-    linear-gradient(var(--accent), var(--accent)) 12% 0 / 14px 34px no-repeat,
-    linear-gradient(var(--accent), var(--accent)) 88% 0 / 14px 34px no-repeat;
-}
+.hang .shot img { aspect-ratio: auto; }
 .shot { margin: 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; box-shadow: var(--shadow); overflow: hidden; }
 .shot img, .shot video { width: 100%; }
 .shot .ph { aspect-ratio: 16 / 10; background: var(--surface); }
