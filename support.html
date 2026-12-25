@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support | SnapshotEdit</title>
+<meta name="description" content="Answers about the SnapshotEdit screenshots folder, where screenshots go, and how to report a bug.">
+<meta name="theme-color" content="#14161b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://tzutalin.github.io/snapshotedit/support.html">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SnapshotEdit">
+<meta property="og:title" content="Support | SnapshotEdit">
+<meta property="og:description" content="Answers about the SnapshotEdit screenshots folder, where screenshots go, and how to report a bug.">
+<meta property="og:url" content="https://tzutalin.github.io/snapshotedit/support.html">
+<meta property="og:image" content="https://tzutalin.github.io/snapshotedit/assets/icon-512.png">
+<meta property="og:image:alt" content="The SnapshotEdit app icon: white corner brackets and an orange marker stroke on a dark square.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Support | SnapshotEdit">
+<meta name="twitter:description" content="Answers about the SnapshotEdit screenshots folder, where screenshots go, and how to report a bug.">
+<meta name="twitter:image" content="https://tzutalin.github.io/snapshotedit/assets/icon-512.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="brand" href="./"><img src="assets/icon-64.png" width="32" height="32" alt="">SnapshotEdit</a>
+  <nav aria-label="Main">
+    <a href="./#features">Features</a>
+    <a href="support.html" aria-current="page">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</header>
+<main id="main" class="page prose">
+  <h1>Support</h1>
+  <p class="meta">Answers to common questions, and how to report a bug.</p>
+
+  <details id="grant">
+    <summary>How do I give SnapshotEdit my screenshots folder?</summary>
+    <p>On first launch, SnapshotEdit asks you to choose the folder where macOS saves screenshots. Click Choose Folder, pick the folder in the window that opens (usually the Desktop), then click Allow Access. The app can only see the folder you pick.</p>
+    <p>If you chose Not now, open the SnapshotEdit menu in the menu bar and choose Choose Screenshots Folder.</p>
+  </details>
+
+  <details id="slow">
+    <summary>Why does a screenshot reach the line late?</summary>
+    <p>macOS shows a floating thumbnail for a few seconds before it saves the file. To skip the wait, press <kbd>Command</kbd> <kbd>Shift</kbd> <kbd>5</kbd>, click Options, and turn off Show Floating Thumbnail.</p>
+  </details>
+
+  <details id="where">
+    <summary>Where do my screenshots go?</summary>
+    <p>They stay in the folder where macOS saved them. SnapshotEdit renames new ones to <code>Screenshot-</code> and the date and time, and shows them on the line. Taking one down removes it from the line and leaves the file. Move to Trash deletes the file. Dropping a screenshot on a folder keeps the file there.</p>
+    <p>If you turn on Hang copied images, those images are saved inside SnapshotEdit's own container instead, because they have no file of their own.</p>
+  </details>
+
+  <details id="change">
+    <summary>How do I change the folder?</summary>
+    <p>Open the SnapshotEdit menu in the menu bar and choose Change Screenshots Folder. To watch more than one folder, use Also watch folders, then Add Folder. Stop Watching removes a folder.</p>
+    <p>If you changed where macOS saves screenshots, also change it here, since the app cannot read that setting itself.</p>
+  </details>
+
+  <details id="hidden">
+    <summary>The line is not showing. What now?</summary>
+    <p>Open the menu and choose Show line, or press the shortcut you set. The line also hides itself when nothing hangs on it. Under Bring the line down, you can have it appear when something new hangs, or when the pointer rests in the menu bar.</p>
+  </details>
+
+  <details id="uninstall">
+    <summary>How do I uninstall SnapshotEdit?</summary>
+    <ol>
+      <li>If Open at login is on, turn it off in the menu, then choose Quit SnapshotEdit.</li>
+      <li>Drag SnapshotEdit from the Applications folder to the Trash.</li>
+      <li>Optional: delete the app's container to remove copied images and exported feedback. In Finder, choose Go, then Go to Folder, enter <code>~/Library/Containers</code> and move the SnapshotEdit folder to the Trash.</li>
+    </ol>
+    <p>Your screenshots are not in the container and are not touched.</p>
+  </details>
+
+  <h2>Report a bug or ask for a feature</h2>
+  <p><a href="https://github.com/tzutalin/snapshotedit/issues/new/choose" rel="noopener">Open a GitHub issue</a>. Please include your macOS version, the SnapshotEdit version, and the steps that cause the problem. Issues are public, so leave out anything private from screenshots and text.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 TzuTa Lin. SnapshotEdit needs macOS 14 or later.</p>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+      <a href="https://github.com/tzutalin/snapshotedit/issues/new/choose" rel="noopener">Report a bug</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
